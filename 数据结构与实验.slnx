@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../第一节第一题/第一节第一题.vcxproj" Id="a5cde966-0017-4ebc-a11e-9518b76d623c" />
+  <Project Path="../第一节第三题/第一节第三题.vcxproj" Id="8c5e976d-4301-4348-b280-2fe93bddf151" />
+  <Project Path="../第一节第二题/第一节第二题.vcxproj" Id="350dac0e-a396-4a4f-8726-52f344c834f4" />
+  <Project Path="../第一节第五题/第一节第五题.vcxproj" Id="cf8c3e53-608a-43df-addc-4576061c2d96" />
+  <Project Path="../第一节第六题/第一节第六题.vcxproj" Id="0c7a0fb5-e057-4516-9296-124e98209ec5" />
+  <Project Path="../第一节第四题/第一节第四题.vcxproj" Id="91b4bf34-a673-4e58-b2c9-fb8fd3b3f487" />
+  <Project Path="数据结构与实验.vcxproj" Id="d6e4edd4-2ba7-45f1-80b4-b14d14609c3d" />
+</Solution>
